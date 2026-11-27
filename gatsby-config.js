@@ -5,7 +5,7 @@ module.exports = {
     // Your Name
     name: 'Seth Davis',
     // Main Site Title
-    title: `Seth Davis | Backend Developer`,
+    title: `Seth Davis | Gameplay Engineer`,
     // Description that goes under your name in main bio
     description: `Gameplay Engineer | Technical Game Design | sethhdavis99@gmail.com | 443-244-5792`,
     // Optional: Twitter account handle
@@ -34,6 +34,12 @@ module.exports = {
         description:
           'Ongoing solo project developed using GODOT. An action beat em\' up developed, engineered, and designed solely by myself.',
         link: 'https://default-frog.itch.io/lasso-lassie',
+      },
+      {
+        name: 'Bebop the Gathering',
+        description:
+          'A complete 360-card custom Magic: The Gathering set inspired by the hit anime: Cowboy Bebop.',
+        link: 'https://www.planesculptors.net/set/cowboy-bebop',
       },
       {
         name: 'Midnight Monorail',
